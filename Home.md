@@ -1,4 +1,4 @@
-Welcome to the Treasure Hunt PowerApp Documentation!
+## Welcome to the Treasure Hunt PowerApp Documentation!
 
 The Treasure Hunt Power App is a project for the simple playful development of skills and knowledge in the use of Microsoft 365.
 
@@ -9,4 +9,4 @@ Special emphasis was put on the simplest possible installation procedure, so tha
 
 The technical basis is based on the three components Microsoft Teams as the runtime environment, SharePoint Lists as the place of data storage and Microsoft Power Apps for the creation of the application and the user interface itself.
 
-Read more at [[1   Installation Process]] to get started with the installation process right away.
+**Read more at [[1   Installation Process]] to get started with the installation process right away.**
