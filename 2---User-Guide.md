@@ -11,7 +11,7 @@ The host sets up the game so that it can start right away (see Host Instructions
 ### Players
 The players can also open the app and easily follow the progress of the game. They perform the tasks and find out the code word together with their teammates.
 
-* Note: As a player, you cannot enter the solution word yourself, this is up to your host. Your game view automatically synchronizes with that of the host, so everyone can look at the same task at any time.* 
+> Note: As a player, you cannot enter the solution word yourself, this is up to your host. Your game view automatically synchronizes with that of the host, so everyone can look at the same task at any time.* 
 
 ## Gameplay
 To play the Treasure Hunt together, start a Teams Meeting. To ensure that you have enough time, it is recommended that you schedule this meeting in advance.
