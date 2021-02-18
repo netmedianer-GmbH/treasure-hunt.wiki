@@ -22,6 +22,7 @@ To play the Treasure Hunt together, start a Teams Meeting. To ensure that you ha
 
 ### Duration
 Of course, the duration of the game depends on how fast you and your team solve the tasks. You can use the following benchmarks for your planning:
+
 * Teams-Professional ca. 60 minutes
 * Teams-Advanced ca. 90 minutes
 * Teams-Beginners ca. 120 minutes
@@ -41,7 +42,7 @@ There are 13 riddles in front of you, which you can solve by accomplishing vario
 ### End of game
 The game is over as soon as you have solved all 13 riddles and tasks!
 
-*Note: If you have to interrupt the game in between, the game saves the score. So if you close the app and open it again at a later time, you can pick up right where you left off.* 
+> Note: If you have to interrupt the game in between, the game saves the score. So if you close the app and open it again at a later time, you can pick up right where you left off.* 
 
 ---
 
@@ -49,16 +50,18 @@ The game is over as soon as you have solved all 13 riddles and tasks!
 Congratulations: you have been chosen to host and guide your teammates through the Treasure Hunt. In order for you to have a successful and fun gaming experience, there are a few things you should keep in mind. 
 
 ### Scheduling
+
 * When scheduling, make sure you have enough time. 
 * Before the game, it is a good practice to explain the process to the game participants. 
 * Define already in the planning, in which language (German / English) you want to play. 
 
-Befor the game appointment:
+Before the game appointment:
 * Set the desired language in teams
 
 ![Host Instruction](./img_user/img_user_1.png)
 
 ![Host Instruction](./img_user/img_user_2.png)
+
 * Create a new team or select the desired existing team
 
 * Create a new channel and select the "Automatically show this channel in everyone's channel list" setting.
@@ -72,6 +75,7 @@ Befor the game appointment:
 ![Host Instruction](./img_user/img_user_7.png)
 
 ![Host Instruction](./img_user/img_user_8.png)
+
 * Select Treasure Hunt
 
 ![Host Instruction](./img_user/img_user_9.png)
@@ -84,7 +88,8 @@ Befor the game appointment:
 ![Host Instruction](./img_user/img_user_10.png)
 
 
-Start the Game
+## Start the Game
+
 * Once you have started the meeting, you must adjust your sound settings before sharing your screen with the open app.
 * Share your screen in full-screen mode so that all graphics are displayed correctly even for your teammates
 * Find a group name with your team and rename the channel after it (this is your groupname during the Treasure Hunt)
@@ -96,6 +101,7 @@ Start the Game
 * Explain the gameplay to your teammates (see above) and answer any open questions. 
 
 ### The Moderation
+
 * Read the tasks accurately to your game participants.
 * Make it a game experience and put yourself in the respective storyline
 * Rejoice with your game mates when a riddle is solved
