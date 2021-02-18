@@ -2,8 +2,6 @@
 
 Treasure Hunt consists of 13 riddles that you must solve as a team by completing tasks. These tasks will then lead you to the code word. If you have successfully solved all 13 riddles, you will find the treasure at the end. 
 
----
-
 ## Game Participants
 To play Treasure Hunt, you will need one host and multiple players. We recommend a maximum of 10 players per game (PLEASE VERIFY). 
 
@@ -13,9 +11,7 @@ The host sets up the game so that it can start right away (see Host Instructions
 ### Players
 The players can also open the app and easily follow the progress of the game. They perform the tasks and find out the code word together with their teammates.
 
-*Note: As a player, you cannot enter the solution word yourself, this is up to your host. Your game view automatically synchronizes with that of the host, so everyone can look at the same task at any time.* 
-
----
+* Note: As a player, you cannot enter the solution word yourself, this is up to your host. Your game view automatically synchronizes with that of the host, so everyone can look at the same task at any time.* 
 
 ## Gameplay
 To play the Treasure Hunt together, start a Teams Meeting. To ensure that you have enough time, it is recommended that you schedule this meeting in advance.
@@ -42,9 +38,7 @@ There are 13 riddles in front of you, which you can solve by accomplishing vario
 ### End of game
 The game is over as soon as you have solved all 13 riddles and tasks!
 
-> Note: If you have to interrupt the game in between, the game saves the score. So if you close the app and open it again at a later time, you can pick up right where you left off.* 
-
----
+> Note: If you have to interrupt the game in between, the game saves the score. So if you close the app and open it again at a later time, you can pick up right where you left off.
 
 ## Host Instruction
 Congratulations: you have been chosen to host and guide your teammates through the Treasure Hunt. In order for you to have a successful and fun gaming experience, there are a few things you should keep in mind. 
@@ -56,6 +50,7 @@ Congratulations: you have been chosen to host and guide your teammates through t
 * Define already in the planning, in which language (German / English) you want to play. 
 
 Before the game appointment:
+
 * Set the desired language in teams
 
 ![Host Instruction](./img_user/img_user_1.png)
@@ -82,7 +77,6 @@ Before the game appointment:
 
 
 * Now the app is included in the channel and playable.
-
 * In the drop-down menu, you can now select your desired game variant
 
 ![Host Instruction](./img_user/img_user_10.png)
