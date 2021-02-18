@@ -1,5 +1,3 @@
-## User Guide
-
 ## Game Structure
 
 Treasure Hunt consists of 13 riddles that you must solve as a team by completing tasks. These tasks will then lead you to the code word. If you have successfully solved all 13 riddles, you will find the treasure at the end. 
