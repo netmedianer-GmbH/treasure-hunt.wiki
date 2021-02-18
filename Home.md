@@ -9,4 +9,4 @@ Special emphasis was put on the simplest possible installation procedure, so tha
 
 The technical basis is based on the three components Microsoft Teams as the runtime environment, SharePoint Lists as the place of data storage and Microsoft Power Apps for the creation of the application and the user interface itself.
 
-**Read more at [[1   Installation Process]] to get started with the installation process right away.**
+__Find out more about the project on our [project page](https://netmedianer-gmbh.github.io/treasure-hunt/) or [[start installing | 1   Installation Process]] right now.__
