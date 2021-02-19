@@ -24,7 +24,7 @@ Of course, the duration of the game depends on how fast you and your team solve 
 * Teams-Beginners ca. 120 minutes
 
 ### Select the Host
-Before your first game date, determine the host so that he or she can make all the necessary preparations (see Host Instructions). The host will be the moderator during the game and will guide you through all the riddles. 
+Before your play the game for the first time, determine the host so that he or she can make all the necessary preparations (see Host Instructions). The host will be the moderator during the game and will guide you through all the riddles. 
 
 ### Select language
 The game is available in German as well as in English. It is automatically set to the language in which your Microsoft Teams or browser is set. Agree in advance which language you want to play so the host can adjust its settings. During the course of the game, always pay attention to the language in which you have to enter the code word. 
@@ -32,8 +32,8 @@ The game is available in German as well as in English. It is automatically set t
 ### Start the game
 There are 13 riddles in front of you, which you can solve by accomplishing various tasks. Team power is needed: Leave no one behind and solve the riddles together. Agree on a code word, which your host then enters. If you are correct, you move on to the next riddle. If it didn't work - you'll have to retry. 
 
-* Learnings: Do you need any support? Behind the "educated pirate skull" are learning contents, suitable for the respective task.
-* Hints: You still just can't get ahead?  Let "Polly the parrot" help you. She has concrete hints for you. But be careful: During the whole game you can only ask Polly for help 3 times. 
+> Learnings: Do you need any support? Behind the "educated pirate skull" are learning contents, suitable for the respective task.
+> Hints: You still just can't get ahead?  Let "Polly the parrot" help you. She has concrete hints for you. But be careful: During the whole game you can only ask Polly for help 3 times. 
 
 ### End of game
 The game is over as soon as you have solved all 13 riddles and tasks!
@@ -74,7 +74,6 @@ Before the game appointment:
 * Select Treasure Hunt
 
 ![Host Instruction](./img_user/img_user_9.png)
-
 
 * Now the app is included in the channel and playable.
 * In the drop-down menu, you can now select your desired game variant
