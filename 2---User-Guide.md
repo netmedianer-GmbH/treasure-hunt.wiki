@@ -3,7 +3,7 @@
 Treasure Hunt consists of 13 riddles that you must solve as a team by completing tasks. These tasks will then lead you to the code word. If you have successfully solved all 13 riddles, you will find the treasure at the end. 
 
 ## Game Participants
-To play Treasure Hunt, you will need one host and multiple players. We recommend a maximum of 10 players per game. 
+To play Treasure Hunt, you will need one host and multiple players. We recommend a minimum of 3 and a maximum of 7 players per game. 
 
 ### Host
 The host sets up the game so that it can start right away (see Host Instructions).The host moderates and keeps track that the tasks are performed on the players. If the players have a suggestion for the code word, the host is the person who enters it.
